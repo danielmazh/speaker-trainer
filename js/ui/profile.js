@@ -124,6 +124,11 @@ export function render(root, ctx) {
           <p class="tiny muted">גרסה <bdi dir="ltr">${esc(String(ctx.E?.APP_VERSION || ''))}</bdi></p>
         </div>
         <div class="card stack-sm">
+          <h2>${icon('smile', 'h-ic')} תתמכו בנו</h2>
+          <p class="small muted">האפליקציה חינמית ובלי פרסומות. תרומה קטנה עוזרת לנו להמשיך לפתח אותה.</p>
+          <a class="btn line" href="https://danielmazh.github.io/support-page/?app=speaker-trainer&amp;lang=he" target="_blank" rel="noopener" data-testid="support-link">${icon('link')} לעמוד התמיכה</a>
+        </div>
+        <div class="card stack-sm">
           <h2>${icon('lock', 'h-ic')} פרטיות</h2>
           <p class="small muted">בלי חשבון, בלי פרסומות, בלי מעקב. ההקלטות לא נשמרות ולא נשלחות. ההתקדמות נשמרת רק בדפדפן הזה.</p>
         </div>

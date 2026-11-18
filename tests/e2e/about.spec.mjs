@@ -12,4 +12,5 @@ test('profile About tab shows copyright and version', async ({ page }) => {
   await expect(about.getByText(/Daniel Mazhbits/)).toBeVisible();
   await expect(about.getByText(/כל הזכויות שמורות/)).toBeVisible();
   await expect(about.getByText(/3\.2\.0/)).toBeVisible();
+  await expect(about.getByTestId('support-link')).toHaveAttribute('href', /support-page\/\?app=speaker-trainer/);
 });
